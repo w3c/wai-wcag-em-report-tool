@@ -26,7 +26,7 @@
     "EDIT": "Wijzig",
     "SUMMARY": "Samenvatting",
     "ALL_RESULTS": "Alle resultaten",
-    "WCAG_OVERVIEW": "<span lang='en'>Web Content Accessibility Guidelines (WCAG) Overview</span>",
-    "HOW_TO_MEET": "<span lang='en'>How to Meet WCAG Quick Reference</span>",
-    "WCAG_EM_OVERVIEW": "<span lang='en'>WCAG Evaluation Methodology (WCAG-EM)</span>"
+    "WCAG_OVERVIEW": "<span lang='en'>Web Content Accessibility Guidelines(WCAG)</span> overzicht",
+    "HOW_TO_MEET": "Hoe te voldoen aan WCAG handleiding",
+    "WCAG_EM_OVERVIEW": "WCAG Evaluatie Methodiek (WCAG-EM)"
 }
