@@ -8,6 +8,7 @@
     "NO": "Nee",
     "NEXT": "Volgende {label}",
     "PREVIOUS": "Vorige {label}",
+    "ACTIVE": "Actief",
     "BUTTON": {
         "ADD": "{subject} toevoegen",
         "INFO": "info",
@@ -25,5 +26,9 @@
     "FOR": "voor",
     "EXPAND_ALL": "Klap alle secties uit",
     "COLLAPSE_ALL": "Sluit alle secties",
-    "DISMISS": "<span lang='en'>Dismiss</span>"
+    "TRANSLATION_ABOUT": "Over deze vertaling",
+    "TRANSLATION_DRAFT": "Deze vertaling door vrijwilligers is een <strong>voorlopige versie</strong>. Het bevat Engelse woorden die op korte termijn zullen worden vertaald.",
+    "TRANSLATION_ACK": "Bekijk <a href='https://www.w3.org/WAI/eval/report-tool/acknowledgements'>het dankwoord</a> voor alle vertalers en medewerkingen.",
+    "TRANSLATION_UNOFFICIAL": "Deze vertaling van WCAG 2 richtlijnen en succes criteria is <strong>onofficieel</strong> en kan mogelijk afwijken van de <a href='https://www.w3.org/WAI/standards-guidelines/wcag/#versions'>Engelse versie</a>.",
+    "DISMISS": "Afwijzen"
 }
